@@ -1,0 +1,2 @@
+exclude:
+  - plenzo-ecommerce/backend/node_modules
